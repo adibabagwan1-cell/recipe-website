@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  Tasty Recipes - Your Cooking Companion</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="recipe.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fas fa-utensils"></i>
+            <span> Adi's Tasty Recipes</span>
+        </div>
+        <button class="hamburger-menu" id="hamburgerMenu">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <h3><i class="fas fa-list"></i> Recipe Categories</h3>
+        <ul class="recipe-categories">
+            <li class="active" data-category="all"><i class="fas fa-th-large"></i> All Recipes</li>
+            <li data-category="breakfast"><i class="fas fa-egg"></i> Breakfast</li>
+            <li data-category="lunch"><i class="fas fa-hamburger"></i> Lunch</li>
+            <li data-category="dinner"><i class="fas fa-utensils"></i> Dinner</li>
+            <li data-category="dessert"><i class="fas fa-ice-cream"></i> Dessert</li>
+            <li data-category="vegetarian"><i class="fas fa-leaf"></i> Vegetarian</li>
+        </ul>
+
+        <h3><i class="fas fa-book-open"></i> Recipe List</h3>
+        <ul class="recipe-list" id="recipeList">
+            
+        </ul>
+    </aside>
+
+    
+    <main class="main-content" id="mainContent">
+        <div class="container">
+            <div class="container-header">
+                <i class="fas fa-images"></i>
+                <h2>Featured Recipes</h2>
+            </div>
+            <div class="container-content">
+                <div class="carousel">
+                    <div class="carousel-slide active" style="background-image: url(cookies.jpg)"></div>
+                    <div class="carousel-slide" style="background-image: url('egg.jpg')"></div>
+                    <div class="carousel-slide" style="background-image: url('dark_chocolatecake.webp')"></div>
+                    <div class="carousel-slide" style="background-image: url('ladoo.jpg')"></div>
+                    <div class="carousel-slide" style="background-image: url('Paneer.jpg');"></div>
+                    <div class="carousel-slide" style="background-image: url('vegetable.webp');"></div>
+                    <div class="carousel-slide" style="background-image: url('chole_bhatura.avif');"></div>
+                    <div class="carousel-slide" style="background-image: url('daltadka.webp');"></div>
+                    
+                    <button class="carousel-arrow prev" id="carouselPrev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-arrow next" id="carouselNext">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    
+                    <div class="carousel-nav">
+                        <div class="carousel-dot active" data-index="0"></div>
+                        <div class="carousel-dot" data-index="1"></div>
+                        <div class="carousel-dot" data-index="2"></div>
+                        <div class="carousel-dot" data-index="3"></div>
+                         <div class="carousel-dot" data-index="4"></div>
+                          <div class="carousel-dot" data-index="5"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="container">
+            <div class="container-header">
+                <i class="fas fa-info-circle"></i>
+                <h2>Recipe Details</h2>
+            </div>
+            <div class="container-content">
+                <div class="recipe-details">
+                    <div>
+                        <img src="Margherita-Pizza.jpg" alt="Classic Margherita Pizza" class="recipe-image" id="recipeImage">
+                    </div>
+                    <div>
+                        <h2 id="recipeTitle">Classic Margherita Pizza</h2>
+                        <p class="recipe-category" id="recipeCategory">Category: <span>Lunch</span></p>
+                        <p id="recipeDescription">A traditional Neapolitan pizza topped with tomato sauce, fresh mozzarella, basil leaves, and a drizzle of olive oil.</p>
+                        
+                        <h3 style="margin-top: 1.5rem;"><i class="fas fa-clipboard-list"></i> Ingredients</h3>
+                        <ul class="ingredients-list" id="ingredientsList">
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="container-header">
+                <i class="fas fa-list-ol"></i>
+                <h2>Cooking Steps</h2>
+            </div>
+            <div class="container-content">
+                <div class="steps-container">
+                    <div class="steps-slide active" id="step1">
+                        <div class="step-number">1</div>
+                        <h3>Prepare the Dough</h3>
+                        <p>In a large bowl, combine flour, yeast, sugar, and salt. Add warm water and olive oil, then knead until smooth and elastic. Let it rise for 1 hour.</p>
+                    </div>
+                    <div class="steps-slide" id="step2">
+                        <div class="step-number">2</div>
+                        <h3>Make the Sauce</h3>
+                        <p>Simmer crushed tomatoes with garlic, olive oil, and herbs for 15-20 minutes until thickened. Season with salt and pepper to taste.</p>
+                    </div>
+                    <div class="steps-slide" id="step3">
+                        <div class="step-number">3</div>
+                        <h3>Assemble the Pizza</h3>
+                        <p>Roll out the dough on a floured surface. Spread sauce evenly, leaving a border for the crust. Top with sliced mozzarella and fresh basil leaves.</p>
+                    </div>
+                    <div class="steps-slide" id="step4">
+                        <div class="step-number">4</div>
+                        <h3>Bake and Serve</h3>
+                        <p>Bake in a preheated oven at 475°F (245°C) for 10-12 minutes until crust is golden and cheese is bubbly. Drizzle with olive oil before serving.</p>
+                    </div>
+                    
+                    <button class="slider-nav prev" id="stepsPrev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="slider-nav next" id="stepsNext">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="container-header">
+                <i class="fas fa-lightbulb"></i>
+                <h2>Cooking Tips</h2>
+            </div>
+            <div class="container-content">
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <i class="fas fa-temperature-high"></i>
+                        <h3>Preheat Properly</h3>
+                        <p>Always preheat your oven for at least 15-20 minutes before baking to ensure even cooking.</p>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fas fa-weight"></i>
+                        <h3>Measure Accurately</h3>
+                        <p>For baking, use a kitchen scale for precise measurements instead of measuring cups.</p>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Rest the Dough</h3>
+                        <p>Let pizza dough rest for at least 30 minutes after kneading for easier stretching.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="container-header">
+                <i class="fas fa-mouse-pointer"></i>
+                <h2>Recipe Actions</h2>
+            </div>
+            <div class="container-content">
+                <div class="button-container">
+                    <button class="btn btn-primary" id="saveRecipeBtn">
+                        <i class="far fa-bookmark"></i> Save Recipe
+                    </button>
+                    <button class="btn btn-secondary" id="printRecipeBtn">
+                        <i class="fas fa-print"></i> Print Recipe
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="container-header">
+                <i class="fas fa-utensil-spoon"></i>
+                <h2>Similar Recipes</h2>
+            </div>
+            <div class="container-content">
+                <div class="recipes-slider">
+                    <div class="recipes-track" id="recipesTrack">
+                    </div>
+                    
+                    <button class="slider-nav prev" id="recipesPrev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="slider-nav next" id="recipesNext">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    
+    <footer>
+        <p>&copy; 2025 Adi's Tasty Recipes. All rights reserved.</p>
+        <p style="margin-top: 0.5rem; opacity: 0.8;">Made with <i class="fas fa-heart" style="color: var(--primary-color);"></i> for food lovers</p>
+    </footer>
+<script src="recipe.js"></script>
+    
+</body>
+</html>
